@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mallow & Crumb | Artisan Bakery</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement">
+        <p>Freshly baked happiness! Get 15% OFF your first order 🎂</p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">Mallow<span>&</span>Crumb.</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartButton" aria-label="Shopping cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content container">
+            <div class="hero-text">
+                <span class="eyebrow">♡ BAKED FRESH EVERY DAY</span>
+
+                <h1>A Little Slice<br>Of <span>Happiness.</span></h1>
+
+                <p>
+                    Life is sweeter with something freshly baked.
+                    Discover handcrafted cakes, dreamy cupcakes
+                    and delicious treats made with love.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Menu <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#about" class="btn btn-outline">Our Story</a>
+                </div>
+
+                <div class="hero-rating">
+                    <div class="avatars">
+                        <img src="https://i.pravatar.cc/80?img=47" alt="Customer">
+                        <img src="https://i.pravatar.cc/80?img=44" alt="Customer">
+                        <img src="https://i.pravatar.cc/80?img=12" alt="Customer">
+                    </div>
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p>Loved by 2,000+ happy customers</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-circle">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900" alt="Beautiful chocolate birthday cake">
+                </div>
+                <div class="floating-card">
+                    <span>♡</span>
+                    <div>
+                        <strong>Made with love</strong>
+                        <small>Fresh & delicious</small>
+                    </div>
+                </div>
+                <div class="hero-decoration">✿</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Strip -->
+    <section class="categories container">
+        <div class="category-item">
+            <span>🎂</span>
+            <p>Custom Cakes</p>
+        </div>
+        <div class="category-item">
+            <span>🧁</span>
+            <p>Cupcakes</p>
+        </div>
+        <div class="category-item">
+            <span>🥐</span>
+            <p>Pastries</p>
+        </div>
+        <div class="category-item">
+            <span>🍪</span>
+            <p>Cookies</p>
+        </div>
+        <div class="category-item">
+            <span>🍩</span>
+            <p>Donuts</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section section-padding" id="menu">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">♡ OUR DELICIOUS COLLECTION</span>
+                <h2>Made Fresh, <span>Just For You.</span></h2>
+                <p>A little sweetness goes a long way. Find your new favourite treat!</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Treats</button>
+                <button class="filter-btn" data-filter="cake">Cakes</button>
+                <button class="filter-btn" data-filter="cupcake">Cupcakes</button>
+                <button class="filter-btn" data-filter="pastry">Pastries</button>
+                <button class="filter-btn" data-filter="cookies">Cookies</button>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <div class="product-card" data-category="cake">
+                    <div class="product-image">
+                        <span class="product-tag">BESTSELLER</span>
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate cake">
+                        <button class="quick-add" data-name="Chocolate Dream Cake" data-price="650">+ Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">★★★★★ <span>(120)</span></div>
+                        <h3>Chocolate Dream Cake</h3>
+                        <div class="product-bottom">
+                            <strong>₹650</strong>
+                            <button class="add-btn" data-name="Chocolate Dream Cake" data-price="650" aria-label="Add Chocolate Dream Cake">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cupcake">
+                    <div class="product-image">
+                        <span class="product-tag pink-tag">CUSTOMER FAVOURITE</span>
+                        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" alt="Vanilla cupcakes">
+                        <button class="quick-add" data-name="Vanilla Dream Cupcakes" data-price="180">+ Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">★★★★★ <span>(95)</span></div>
+                        <h3>Vanilla Dream Cupcakes</h3>
+                        <div class="product-bottom">
+                            <strong>₹180</strong>
+                            <button class="add-btn" data-name="Vanilla Dream Cupcakes" data-price="180" aria-label="Add Vanilla cupcakes">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pastry">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Fresh croissants">
+                        <button class="quick-add" data-name="Butter Croissant" data-price="120">+ Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">★★★★★ <span>(80)</span></div>
+                        <h3>Butter Croissant</h3>
+                        <div class="product-bottom">
+                            <strong>₹120</strong>
+                            <button class="add-btn" data-name="Butter Croissant" data-price="120" aria-label="Add Croissant">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cookies">
+                    <div class="product-image">
+                        <span class="product-tag">NEW</span>
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Chocolate cookies">
+                        <button class="quick-add" data-name="Choco Chip Cookies" data-price="150">+ Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">★★★★★ <span>(75)</span></div>
+                        <h3>Choco Chip Cookies</h3>
+                        <div class="product-bottom">
+                            <strong>₹150</strong>
+                            <button class="add-btn" data-name="Choco Chip Cookies" data-price="150" aria-label="Add cookies">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cake">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600" alt="Strawberry cake">
+                        <button class="quick-add" data-name="Strawberry Bliss Cake" data-price="750">+ Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">★★★★★ <span>(110)</span></div>
+                        <h3>Strawberry Bliss Cake</h3>
+                        <div class="product-bottom">
+                            <strong>₹750</strong>
+                            <button class="add-btn" data-name="Strawberry Bliss Cake" data-price="750" aria-label="Add Strawberry cake">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cupcake">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=600" alt="Chocolate cupcakes">
+                        <button class="quick-add" data-name="Chocolate Fudge Cupcake" data-price="200">+ Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">★★★★★ <span>(90)</span></div>
+                        <h3>Chocolate Fudge Cupcake</h3>
+                        <div class="product-bottom">
+                            <strong>₹200</strong>
+                            <button class="add-btn" data-name="Chocolate Fudge Cupcake" data-price="200" aria-label="Add Chocolate cupcake">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pastry">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" alt="Fresh baked bread">
+                        <button class="quick-add" data-name="Artisan Fresh Bread" data-price="160">+ Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">★★★★★ <span>(65)</span></div>
+                        <h3>Artisan Fresh Bread</h3>
+                        <div class="product-bottom">
+                            <strong>₹160</strong>
+                            <button class="add-btn" data-name="Artisan Fresh Bread" data-price="160" aria-label="Add Bread">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cookies">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Glazed donuts">
+                        <button class="quick-add" data-name="Sweet Glazed Donuts" data-price="100">+ Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">★★★★★ <span>(88)</span></div>
+                        <h3>Sweet Glazed Donuts</h3>
+                        <div class="product-bottom">
+                            <strong>₹100</strong>
+                            <button class="add-btn" data-name="Sweet Glazed Donuts" data-price="100" aria-label="Add Donuts">+</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer -->
+    <section class="offer-section">
+        <div class="container offer-content">
+            <div class="offer-text">
+                <span>🎀 A LITTLE SOMETHING SPECIAL</span>
+                <h2>Sweet Moments<br>Deserve <em>Sweet Treats!</em></h2>
+                <p>Celebrate life's little moments with our handcrafted cakes and delicious desserts.</p>
+                <a href="#menu" class="btn btn-dark">Order Your Favourite <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="offer-image">
+                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800" alt="Beautiful celebration cake">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-padding" id="about">
+        <div class="container about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1556217477-d325251ece38?w=800" alt="Baker preparing fresh bakery treats">
+                <div class="about-badge">
+                    <strong>100%</strong>
+                    <span>Made with<br>Love ♡</span>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <span class="eyebrow">♡ A LITTLE ABOUT US</span>
+                <h2>More Than A Bakery, <span>It's A Feeling.</span></h2>
+                <p>
+                    At Mallow & Crumb, we believe every bite should bring a smile.
+                    What started as a little dream of spreading happiness through
+                    baking has grown into a place where every treat tells a story.
+                </p>
+                <p>
+                    We use fresh ingredients, a whole lot of love, and a pinch
+                    of creativity to make every moment extra special.
+                </p>
+
+                <div class="about-points">
+                    <div><i class="fa-solid fa-heart"></i> Fresh Ingredients</div>
+                    <div><i class="fa-solid fa-star"></i> Handcrafted Daily</div>
+                    <div><i class="fa-solid fa-cake-candles"></i> Made With Love</div>
+                    <div><i class="fa-solid fa-leaf"></i> Quality You Can Taste</div>
+                </div>
+
+                <a href="#contact" class="btn btn-primary">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features-section">
+        <div class="container features-grid">
+            <div class="feature">
+                <span>🥐</span>
+                <h3>Freshly Baked</h3>
+                <p>Every single day, just for you.</p>
+            </div>
+            <div class="feature">
+                <span>💗</span>
+                <h3>Made With Love</h3>
+                <p>Every bite made with care.</p>
+            </div>
+            <div class="feature">
+                <span>🌿</span>
+                <h3>Quality Ingredients</h3>
+                <p>Only the good stuff goes in.</p>
+            </div>
+            <div class="feature">
+                <span>🎁</span>
+                <h3>Beautifully Packed</h3>
+                <p>Perfect treats for every occasion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews-section section-padding" id="reviews">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">♡ SWEET WORDS FROM OUR CUSTOMERS</span>
+                <h2>Love Is In Every <span>Bite.</span></h2>
+                <p>Don't just take our word for it!</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The chocolate cake was absolutely heavenly! It was so soft, fresh and delicious. Definitely ordering again!"</p>
+                    <div class="review-user">
+                        <img src="https://i.pravatar.cc/100?img=47" alt="Customer">
+                        <div><strong>Priya Sharma</strong><small>Happy Customer</small></div>
+                    </div>
+                </div>
+
+                <div class="review-card highlighted-review">
+                    <div class="stars">★★★★★</div>
+                    <p>"Such a cute bakery! Their cupcakes are beautiful and taste even better. The packaging is just adorable!"</p>
+                    <div class="review-user">
+                        <img src="https://i.pravatar.cc/100?img=44" alt="Customer">
+                        <div><strong>Ananya Verma</strong><small>Happy Customer</small></div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Ordered a birthday cake and it was perfect. Beautiful design, amazing taste and wonderful service!"</p>
+                    <div class="review-user">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="Customer">
+                        <div><strong>Riya Gupta</strong><small>Happy Customer</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container newsletter-content">
+            <div>
+                <span class="eyebrow">♡ SOMETHING SWEET IS COMING</span>
+                <h2>Stay In Our <span>Sweet Loop!</span></h2>
+                <p>Subscribe for bakery updates, special offers and a little sweetness in your inbox.</p>
+            </div>
+
+            <form id="newsletterForm" class="newsletter-form">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">♡ WE'D LOVE TO HEAR FROM YOU</span>
+                <h2>Let's Make Something <span>Sweet!</span></h2>
+                <p>Have a question or a special cake request? Drop us a message.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div><strong>Visit Our Bakery</strong><p>Your City, India</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div><strong>Call Us</strong><p>+91 98765 43210</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div><strong>Email Us</strong><p>hello@mallowandcrumb.com</p></div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <div><strong>Opening Hours</strong><p>Mon - Sun: 9 AM - 9 PM</p></div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject">
+                    <textarea rows="5" placeholder="Tell us something sweet..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">Mallow<span>&</span>Crumb.</a>
+                <p>Bringing sweetness to your everyday moments, one delicious bite at a time. ♡</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#about">About Us</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+
+            <div>
+                <h3>Our Treats</h3>
+                <a href="#menu">Custom Cakes</a>
+                <a href="#menu">Cupcakes</a>
+                <a href="#menu">Cookies</a>
+                <a href="#menu">Pastries</a>
+            </div>
+
+            <div>
+                <h3>Get In Touch</h3>
+                <p>hello@mallowandcrumb.com</p>
+                <p>+91 98765 43210</p>
+                <p>Made with ♡ in India</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Mallow & Crumb. All Rights Reserved. Made with ♡</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h2>Your Sweet Cart 🛍️</h2>
+                <button id="closeCart" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Your cart is looking a little empty! 🧁</p>
+            </div>
+
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total</strong>
+                    <strong id="cartTotal">₹0</strong>
+                </div>
+                <button class="btn btn-primary checkout-btn" id="checkoutBtn">Proceed to Checkout <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">Added to your sweet cart! ♡</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
